@@ -16,4 +16,4 @@ npm run dev
 - Next.js 16 + React 19
 - TypeScript
 - Tailwind CSS
-- Хариу үйлдэл сайтай dashboard интерфейс
+- Fantasy game menu and fullscreen coding battle interface
